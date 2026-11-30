@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:33:44.540Z",
+  "generatedAt": "2026-11-30T13:01:22.730Z",
   "source": "Companies pulled via GoHighLevel API v2 (Contacts search by tag; Businesses endpoint for company custom fields), joined by businessId.",
   "views": {
     "all": {
@@ -1124,7 +1124,7 @@
           "contacts": [
             {
               "name": "ladonna diller",
-              "email": ""
+              "email": null
             },
             {
               "name": "carla pisani",
@@ -1722,7 +1722,7 @@
             },
             {
               "name": "kimberly butler",
-              "email": ""
+              "email": null
             },
             {
               "name": "david rainen",
@@ -3771,7 +3771,7 @@
             },
             {
               "name": "kimberly butler",
-              "email": ""
+              "email": null
             },
             {
               "name": "david rainen",
@@ -4067,7 +4067,7 @@
           "contacts": [
             {
               "name": "ladonna diller",
-              "email": ""
+              "email": null
             },
             {
               "name": "carla pisani",
