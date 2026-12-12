@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:01:19.352Z",
+  "generatedAt": "2026-12-12T13:02:01.493Z",
   "source": "Companies pulled via GoHighLevel API v2 (Contacts search by tag; Businesses endpoint for company custom fields), joined by businessId.",
   "views": {
     "all": {
@@ -744,10 +744,14 @@
         },
         {
           "company": "Key West Criminal Defense",
-          "contactCount": 1,
+          "contactCount": 2,
           "contacts": [
             {
-              "name": "alan a fowler, esq.",
+              "name": "gabriel king",
+              "email": "gabriel@kwcdlaw.com"
+            },
+            {
+              "name": "alan fowler",
               "email": "alan@kwcdlaw.com"
             }
           ],
@@ -2312,10 +2316,14 @@
         },
         {
           "company": "Key West Criminal Defense",
-          "contactCount": 1,
+          "contactCount": 2,
           "contacts": [
             {
-              "name": "alan a fowler, esq.",
+              "name": "gabriel king",
+              "email": "gabriel@kwcdlaw.com"
+            },
+            {
+              "name": "alan fowler",
               "email": "alan@kwcdlaw.com"
             }
           ],
